@@ -15,3 +15,8 @@ terraform apply
 terraform destroy
 
 
+
+## Architecture Diagram
+![Enterprise Azure Hub-and-Spoke Landing Zone Architecture](docs/architecture.png)
+
+See [Live Deployment & Governance Verification Proof](docs/verification-proof.md).
